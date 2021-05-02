@@ -16,4 +16,5 @@
 🌙 ~ Modérateur      
 👷 ~ Buildeur  
 🆘 ~ Guide
+✒️ ~ Graphiste
 
