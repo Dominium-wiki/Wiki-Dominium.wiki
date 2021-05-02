@@ -1,1 +1,1 @@
-Le 23 avril 2030 : Le Grand Froid se lève. Cette période de 10 ans commença par tuer les hommes mais ils finirent par s’adapter. Les hommes-reptiles n’eurent pas cette chance et moururent jusqu’au dernier. Pas d’événement.
+**Le 23 avril 2030** : Le Grand Froid se lève. Cette période de 10 ans commença par tuer les hommes mais ils finirent par s’adapter. Les hommes-reptiles n’eurent pas cette chance et moururent jusqu’au dernier. Pas d’événement.
