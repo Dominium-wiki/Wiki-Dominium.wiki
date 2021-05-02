@@ -1,1 +1,1 @@
-Le 21 juillet : Fête nationale. Tout les 24 juillet les créatures sont désactivées mais le pvp reste activé. Giveaway organisé.
+**Le 21 juillet :** Fête nationale. Tout les 24 juillet les créatures sont désactivées mais le pvp reste activé. Giveaway organisé.
