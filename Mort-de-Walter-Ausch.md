@@ -1,1 +1,1 @@
-Jour de la mort de Walter Ausch, le célèbre unificateur de gang. Il perdit la vie dans une embuscade tendue par ses opposants. Toute la semaine, des défis sont organisés avec des récompenses à la clé.
+Le 03 janvier 2023 : Jour de la mort de Walter Ausch, le célèbre unificateur de gang. Il perdit la vie dans une embuscade tendue par ses opposants. Toute la semaine, des défis sont organisés avec des récompenses à la clé.
