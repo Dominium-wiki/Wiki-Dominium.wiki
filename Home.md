@@ -18,6 +18,8 @@
 
 </p>
 
+Utilisez le menu sur le coté pour naviguez dans le wiki!
+
 
 
 ## 🛠 | Principe
