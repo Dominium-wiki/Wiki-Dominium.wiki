@@ -2,6 +2,7 @@
 <img src="https://cdn.discordapp.com/icons/717998158130708550/20990afe2fc8f89f6e88533b5cbc162e.png">
 </p>
 
+Utilisez le menu sur le coté pour naviguez dans le wiki!
 # Wiki
 <p align="center">
 🛡 | L'humanité a sombré dans le chaos !
@@ -17,8 +18,6 @@
    <img alt="GitHub license" src="https://img.shields.io/github/license/devgabrieldejesus/readme-model?color=4A90E2&label=LICENSE&logo=3C424B&logoColor=3C424B&style=for-the-badge&labelColor=222222" />
 
 </p>
-
-Utilisez le menu sur le coté pour naviguez dans le wiki!
 
 
 
