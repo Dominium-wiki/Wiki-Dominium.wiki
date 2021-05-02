@@ -1,4 +1,4 @@
 # Evénements
 
 - [[Jour]]
-  - [[Jour#jour]]
+  - [[https://github.com/Dominium-wiki/Wiki-Dominium/wiki/Jour]]
