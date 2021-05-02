@@ -1,1 +1,1 @@
-Jour de Noël, cette tradition ne s’est pas perdue. Giveall organisé, pvp désactivé.
+**Jour de Noël**, cette tradition ne s’est pas perdue. Giveall organisé, pvp désactivé.
