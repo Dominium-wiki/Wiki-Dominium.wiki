@@ -1,3 +1,3 @@
-# test
-- Acceuil : [[Home]]
+# Retournez à l'Accueil
+- Accueil : [[Home]]
 
