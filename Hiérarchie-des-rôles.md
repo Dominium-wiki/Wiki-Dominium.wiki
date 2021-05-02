@@ -12,7 +12,7 @@
 🔓 ~ Dévelopeur  
 👾 ~ Dévelopeur-IG  
 🖥 ~ Dévelopeur-discord  
-Responsable RP  
+🎠 ~ Responsable RP  
 🌙 ~ Modérateur      
 👷 ~ Buildeur  
 🆘 ~ Guide
