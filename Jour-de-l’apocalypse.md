@@ -1,1 +1,1 @@
-Le 4 juin 2020 : Jour de l’apocalypse, l’humanité sombre dans la sauvagerie, des créatures jusque là endormies se réveillent. Plus de la moitié de la population mondiale meure. Tout les 04 juin, le pvp est désactivé et une créature est rajoutée au serveur. Triple giveaway organisé.
+**Le 4 juin 2020 :** Jour de l’apocalypse, l’humanité sombre dans la sauvagerie, des créatures jusque là endormies se réveillent. Plus de la moitié de la population mondiale meure. Tout les 04 juin, le pvp est désactivé et une créature est rajoutée au serveur. Triple giveaway organisé.
