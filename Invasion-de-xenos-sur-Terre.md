@@ -1,1 +1,1 @@
-Le 01 mars 2024 : Une race de xenos fait son apparition sur Terre. Ces reptiles à corps d’homme chassent les hommes. La moitié des survivants se fit sacrifier à leurs dieux. Seul l’arrivée du Grand Froid les vaincra.
+**Le 01 mars 2024 :** Une race de xenos fait son apparition sur Terre. Ces reptiles à corps d’homme chassent les hommes. La moitié des survivants se fit sacrifier à leurs dieux. Seul l’arrivée du Grand Froid les vaincra.
