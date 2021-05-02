@@ -23,4 +23,6 @@
 # 🌙 ~ Modérateur
 - Etsujiro#9653
 
+# ✒️ ~ Graphiste
+- Mimichine#1573
 
